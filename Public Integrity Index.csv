@@ -1,0 +1,31 @@
+Variable,Variable and Measurement
+Judicial Independence,Based on the “judicial independence” indicator from the Executive Opinion Survey of the World Economic
+,"Forum Global Competitiveness Dataset. This indicator asks the question “To what extent is the judiciary in your country independent from influences of members of government, citizens, or firms? [1 = heavily influenced; 7 = entirely independent]. The same data is used for the 2019 and 2021 editions, as a new version has not yet been released.The indicator has been standardized and transformed to be in range between 1 and 10, with 10 implying the highest judicial independence.The data by country can be found here."
+Administrative Transparency,Consists of the standardized sum of individual scores for the following items in the de facto Transparency Index:
+,T-Index de facto 3 – Public procurement
+,T-Index de facto 4 – Land cadaster
+,T-Index de facto 5 – Register of commerce
+,T-Index de facto 6 – Auditor General’s annual report
+,"The T-Index is based on independent data collection and review by the ERCAS team. The value has been standardized and transformed to be in range between 1 and 10, with 10 implying the highest administrative transparency."
+,The data by country can be found here.
+Online Services,"The score is based on the Online Services Index, with integrates the UN E-Government Development Index. The data used stems from the report released in 2020."
+,"The values have been transformed to be in range between 1 and 10, with 10 implying the highest trade openness."
+,The data by country can be found here.
+Budget Transparency,"Simple mean value of the scores resulting from 14 specific questions from the Open Budget Survey that cover transparency of the Executive’s Budget Proposal. More information on questions and respective scores is presented in the full dataset. The data are to a large extent provided by the International Budget Partnership and in some cases reliance is placed on own data (these cases are noted with an asterisk in the spreadsheet provided below). For these countries, the same data is used for all IPI editions as no new data is available. For data extracted from the Open Budget Survey results, the same values are used for the 2019 and 2021 editions, as a new version has not yet been released."
+,"The value has been standardized and transformed to be in range between 1 and 10, with 10 implying the highest budget transparency."
+,The data by country can be found here.
+E-Citizenship,Simple mean of standardized values of:
+,Fixed broadband subscriptions (% population)
+,Internet users (% population)
+,Facebook users (% population)
+,The first two variables were taken from International Telecommunication Union’s ICT Dataset; the latter is from the Internet World Stats.
+,"The value has been transformed to be in the range between 1 and 10, with 10 implying the highest score for E-Citizenship."
+,The data by country can be found here.
+Freedom of the Press,"The score stems from Reporters without Borders’ Press Freedom Index. Until 2019, the source used was Freedom House’s Freedom of the Press Report."
+,"The values are standardized and transformed to be in range between 1 and 10, with 10 implying the highest freedom of the press."
+,The data by country can be found here.
+life expectancy,From World Bank
+mean years of schooling,From World Bank
+GNI per capita,From World Bank
+population,From World Bank
+urban population,From World Bank

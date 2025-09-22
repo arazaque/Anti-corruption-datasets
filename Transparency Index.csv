@@ -1,0 +1,15 @@
+Note on T-Index components,"The scores for T-Index 2024 are composed of 14 de-facto components and 6 de-jure components. Each country is evaluated on a score of 0, 0.5 and 1 consisting of no fulfillment, partial fulfillment and fulfillmet per each component."
+Methodology,Consult the methodology of the T-Index for more information on the scoring system: https://corruptionrisk.org/t-index-methodology/
+Detailed scores,"To access the detailed dataset with country scores per each sub-component, reach out at: info@againstcorruption.eu "
+,
+VARIABLE,LABEL
+Countryname,Country name
+Countrycode 1,Encoded ISO3 country code (values)
+Countrycode 2,Encoded ISO3 country code (values)
+Region_new,"Regional classification by ERCAS, abbreviated"
+df_totalscore,T-Index de facto score (0-14)
+dj_total score,T-Index de jure score (0-5) for 2021 and (0-6) for 2023.
+df_fulfillment,T-Index de facto fulfillment out of 14 components
+dj_fulfillment,T-Index de jure fulfillment out of 6 components (Note: 5 components for 2021)
+tindex_total,T-Index total score (de facto + de jure - 0-19) for 2021 and (0-20) for 2023.
+tindex_fulfillment,T-Index de jure fulfillment out of 20 components (Note: 19 components for 2021)
